@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparador de Artículos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="../assets/img/icon.png">
+
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/sideBar.css">
+    <link rel="stylesheet" href="../assets/css/header.css">
+    <link rel="stylesheet" href="../assets/css/article.css">
+    <link rel="stylesheet" href="../assets/css/resultadoCompraciones.css">
+    <link rel="stylesheet" href="../assets/css/footer.css">
+    <link rel="stylesheet" href="../assets/css/mediaQueries.css">
+    
+
+</head>
+<body>
+    <div class="layout">
+        <nav class="sidebar" aria-label="Navegación principal">
+            <ul class="sidebar__list">
+                <li class="sidebar__item">
+                    <a href="#inicio" class="sidebar__link sidebar__link--active"  aria-current="page">Inicio</a>
+                    <a href="#articulos" class="sidebar__link">Artículos</a>
+                    <a href="#comparacion" class="sidebar__link">Comparación</a>
+                    <a href="https://www.uax.com" class="sidebar__link" target="_blank" rel="noopener noreferrer">UAX</a>
+                    <a href="https://www.uax.com" class="sidebar__link" target="_blank" rel="noopener noreferrer">La Universidad</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="main-area">
+            <header class="header">
+                <div class="header__texts">
+                    <h1 class="header__title">Comparador de Artículos</h1>
+                    <h2 class="header__center">Universidad Alfonso X el Sabio</h2>
+                </div>
+
+                <div class="header__logo">
+                    <img src="/assets/img/logo.png" alt="Logotipo del periódico o de la aplicación" class="logo">
+                </div>
+            </header>
+
+            <main>
+                <section id="articulos" class="section section--articles" aria-labelledby="titulo-articulos">
+                    <article class="article-card">
+                        <header class="article__header">
+                            <h3 class="article__title">Artículo 1: Innovación Tecnológica</h3>
+                        </header>
+                        <p class="article__text">
+                            Lorem ipsum dolor sit amet consectetur adipiscing elit, molestie risus eu sodales laoreet feugiat nam. <br>
+                            Llamcorper pharetra cras nullam nec potentis sem habitasse
+                        </p>
+                        <ul class="article__list">
+                            <li>Ventaja: Actualización constante de noticias.</li>
+                            <li>Desventaja: Filtro de calidad variable.</li>
+                        </ul>
+                    </article>
+
+                    <article class="article-card">
+                        <header class="article__header">
+                            <h3 class="article__title">Artículo 2: Impacto de la IA en la Sociedad</h3>
+                        </header>
+                        <p class="article__text">
+                            Lorem ipsum dolor sit amet consectetur adipiscing elit, molestie risus eu sodales laoreet feugiat nam. <br>
+                            Llamcorper pharetra cras nullam nec potentis sem habitasse
+                        </p>
+                        <ul class="article__list">
+                            <li>Ventaja: Optimización de tareas repetitivas.</li>
+                            <li>Desventaja: Riesgos éticos a considerar.</li>
+                        </ul>
+                    </article>
+                </section>
+
+                <section id="comparacion" class="section__results" aria-labelledby="titulo-resultados">
+                    <div class="results__header">
+                        <h2 class="section__title">Resultados de la Comparación</h2>
+                    </div>
+
+                    <div class="results">
+                        <div class="result-card">
+                            <span class="result__label">Artículo A</span>
+                            <span class="result__value" aria-label="Ochenta y cinco por ciento">85%</span>
+                        </div>
+
+                        <div class="result-card">
+                            <span class="result__label">Artículo B</span>
+                            <span class="result__value" aria-label="Setenta y ocho por ciento">78%</span>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <footer class="footer">
+                <p class="footer__text">
+                    © 2024 Universidad Alfonso X el Sabio 
+                    <a href="https://www.uax.com" class="footer__link" target="_blank" rel="noopener noreferrer"> - https://www.uax.es </a>
+                </p>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>

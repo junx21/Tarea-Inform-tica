@@ -1,0 +1,19 @@
+.footer {
+    background-color: var(--color-sidebar-bg); 
+    color: var(--color-white);
+    padding: 0.5rem 2rem;
+    text-align: center;
+    font-size: 0.8rem;
+    margin-top: auto;
+
+}
+
+.footer__link {
+    color: blue;
+    text-decoration: none;
+}
+
+.footer__link:hover,
+.footer__link:focus-visible {
+    text-decoration: underline;
+}

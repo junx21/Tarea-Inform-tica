@@ -1,0 +1,46 @@
+.sidebar {
+    background-color: var(--color-sidebar-bg);
+    color: var(--color-white);
+    padding: 1rem 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.sidebar__title {
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 0 0.75rem;
+}
+
+.sidebar__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.sidebar__item + .sidebar__item {
+    margin-top: 0.25rem;
+}
+
+.sidebar__link {
+    display: block;
+    text-decoration: none;
+    color: var(--color-white);
+    padding: 0.75rem 0.9rem;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.sidebar__link:hover,
+.sidebar__link:focus-visible {
+    background-color: var(--color-primary-dark);
+    outline: none;
+    transform: translateY(-1px);
+}
+
+.sidebar__link--active {
+    background-color: var(--color-primary);
+    font-weight: 500;
+}
